@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "orespawn_reborn_java"
+version = "0.1.0-phase1"
+displayName = "OreSpawn Reborn Java - Fase 1"
+authors = "McEmerald53"
+description = '''
+Reconstruccion por fases, con codigo y texturas propios, de la experiencia
+de minerales y equipo del OreSpawn clasico. Fase 1: menas, materiales,
+herramientas, armaduras, recetas y generacion en el Overworld.
+Proyecto privado en desarrollo.
+'''
+
+[[dependencies.orespawn_reborn_java]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.orespawn_reborn_java]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

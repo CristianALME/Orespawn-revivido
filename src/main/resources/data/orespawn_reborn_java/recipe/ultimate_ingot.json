@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TUT",
+    "UIU",
+    "TUT"
+  ],
+  "key": {
+    "T": {
+      "item": "orespawn_reborn_java:titanium_ingot"
+    },
+    "U": {
+      "item": "orespawn_reborn_java:uranium_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "orespawn_reborn_java:ultimate_ingot",
+    "count": 4
+  }
+}

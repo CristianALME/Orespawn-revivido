@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "orespawn_reborn_java:salt"
+    }
+  },
+  "result": {
+    "id": "orespawn_reborn_java:salt_block",
+    "count": 1
+  }
+}

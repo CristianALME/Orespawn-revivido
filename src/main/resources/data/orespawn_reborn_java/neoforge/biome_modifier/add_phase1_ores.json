@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "orespawn_reborn_java:salt_ore",
+    "orespawn_reborn_java:amethyst_ore",
+    "orespawn_reborn_java:titanium_ore",
+    "orespawn_reborn_java:uranium_ore",
+    "orespawn_reborn_java:ruby_ore"
+  ],
+  "step": "underground_ores"
+}

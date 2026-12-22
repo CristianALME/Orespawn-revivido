@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn_reborn_java:amethyst_ore",
+    "orespawn_reborn_java:deepslate_amethyst_ore",
+    "orespawn_reborn_java:salt_ore",
+    "orespawn_reborn_java:deepslate_salt_ore",
+    "orespawn_reborn_java:amethyst_block",
+    "orespawn_reborn_java:salt_block"
+  ]
+}

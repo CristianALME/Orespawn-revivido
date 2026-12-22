@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "orespawn_reborn_java:amethyst"
+    }
+  },
+  "result": {
+    "id": "orespawn_reborn_java:amethyst_leggings",
+    "count": 1
+  }
+}

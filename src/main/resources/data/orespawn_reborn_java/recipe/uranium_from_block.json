@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn_reborn_java:uranium_block"
+    }
+  ],
+  "result": {
+    "id": "orespawn_reborn_java:uranium_ingot",
+    "count": 9
+  }
+}

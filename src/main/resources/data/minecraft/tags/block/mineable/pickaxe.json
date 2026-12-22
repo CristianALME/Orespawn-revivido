@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn_reborn_java:amethyst_ore",
+    "orespawn_reborn_java:ruby_ore",
+    "orespawn_reborn_java:titanium_ore",
+    "orespawn_reborn_java:uranium_ore",
+    "orespawn_reborn_java:salt_ore",
+    "orespawn_reborn_java:deepslate_amethyst_ore",
+    "orespawn_reborn_java:deepslate_ruby_ore",
+    "orespawn_reborn_java:deepslate_titanium_ore",
+    "orespawn_reborn_java:deepslate_uranium_ore",
+    "orespawn_reborn_java:deepslate_salt_ore",
+    "orespawn_reborn_java:amethyst_block",
+    "orespawn_reborn_java:ruby_block",
+    "orespawn_reborn_java:titanium_block",
+    "orespawn_reborn_java:uranium_block",
+    "orespawn_reborn_java:salt_block",
+    "orespawn_reborn_java:ultimate_block"
+  ]
+}

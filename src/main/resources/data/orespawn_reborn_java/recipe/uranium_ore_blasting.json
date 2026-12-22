@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "orespawn_reborn_java:uranium_ore"
+  },
+  "result": {
+    "id": "orespawn_reborn_java:uranium_nugget",
+    "count": 4
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

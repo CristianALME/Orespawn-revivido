@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "orespawn_reborn_java:ruby"
+    }
+  },
+  "result": {
+    "id": "orespawn_reborn_java:ruby_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "orespawn_reborn_java:deepslate_ruby_ore"
+  },
+  "result": {
+    "id": "orespawn_reborn_java:ruby",
+    "count": 1
+  },
+  "experience": 1.2,
+  "cookingtime": 100
+}
